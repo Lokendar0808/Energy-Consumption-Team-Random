@@ -1,0 +1,61 @@
+{
+  "records": 1200,
+  "source_dataset": "Energy_dataset.csv",
+  "target": "energy_kWh",
+  "numeric_features": [
+    "voltage_V",
+    "current_A",
+    "power_factor",
+    "reactive_power_kVAR",
+    "frequency_Hz",
+    "machine_utilization_%",
+    "production_output_units",
+    "operator_count",
+    "material_usage_kg",
+    "ambient_temp_C",
+    "humidity_%",
+    "hour",
+    "day",
+    "day_of_week",
+    "month",
+    "weekend"
+  ],
+  "categorical_features": [
+    "machine_id",
+    "operation_id",
+    "shift_type",
+    "production_mode"
+  ],
+  "excluded_for_leakage_protection": [
+    "energy_kWh",
+    "forecast_energy_kWh",
+    "energy_state",
+    "allocation_recommendation"
+  ],
+  "split": "80% train / 20% test; random_state=42",
+  "models": [
+    {
+      "Model": "Linear Regression",
+      "MAE": 0.0241,
+      "RMSE": 0.0361,
+      "R2": 0.9998,
+      "MAPE": 0.2052
+    },
+    {
+      "Model": "Random Forest Regression",
+      "MAE": 0.0781,
+      "RMSE": 0.1202,
+      "R2": 0.9983,
+      "MAPE": 0.631
+    },
+    {
+      "Model": "Decision Tree Regression",
+      "MAE": 0.1118,
+      "RMSE": 0.1596,
+      "R2": 0.997,
+      "MAPE": 0.9155
+    }
+  ],
+  "best_model": "Linear Regression",
+  "anomaly_count": 1
+}

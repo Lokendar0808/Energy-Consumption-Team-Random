@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2,MAPE
+Linear Regression,0.0241,0.0361,0.9998,0.2052
+Random Forest Regression,0.0781,0.1202,0.9983,0.631
+Decision Tree Regression,0.1118,0.1596,0.997,0.9155
